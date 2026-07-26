@@ -1,28 +1,28 @@
 # MusicMind RAG - Asistente Musical
 
-## Descripcion
-Asistente musical basado en RAG que recomienda canciones usando busqueda semantica. Combina datasets de Spotify y K-pop Hits.
+## Descripción
+Asistente musical basado en RAG (Retrieval-Augmented Generation) que recomienda canciones mediante búsqueda semántica. El sistema combina datasets musicales para ofrecer sugerencias precisas según los requerimientos del usuario.
 
-## Caracteristicas
-- Busqueda semantica de canciones por texto libre
-- Filtros por estado de animo y fuente (Spotify/K-pop)
-- Recomendaciones personalizadas
-- Interfaz interactiva con Gradio
+## Características
+- Búsqueda semántica de canciones por texto libre.
+- Filtros por estado de ánimo y fuente de datos.
+- Recomendaciones musicales personalizadas.
+- Interfaz interactiva y moderna desarrollada con Gradio.
 
-## Tecnologias
-- Python + Pandas
-- Sentence Transformers (embeddings)
-- Chroma DB (base vectorial)
-- Gradio (interfaz)
+## Tecnologías
+- Python y Pandas
+- Sentence Transformers (Generación de embeddings)
+- ChromaDB (Base de datos vectorial)
+- Gradio (Interfaz de usuario)
 
-## Estructura
-- `src/`: Codigo fuente modular
-- `data/`: Dataset procesado (ejemplo)
+## Estructura del Proyecto
+- `src/`: Código fuente modular del sistema.
+- `data/`: Directorio para los conjuntos de datos procesados.
 
-## Instalacion y uso
-1. Clonar el repositorio
-2. Instalar dependencias: `pip install -r requirements.txt`
-3. Ejecutar en Colab o localmente
+## Instalación y Uso
+1. Clonar el repositorio.
+2. Instalar las dependencias ejecutando: `pip install -r requirements.txt`
+3. Ejecutar la aplicación en Google Colab o en un entorno local.
 
-## Demo
-[Demo en vivo](https://5f9d3a13d6a31c7d2c.gradio.live/)
+## Demo en Vivo
+[Acceso a la interfaz de Gradio](https://5f9d3a13d6a31c7d2c.gradio.live/)
