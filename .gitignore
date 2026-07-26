@@ -1,0 +1,6 @@
+chroma_db/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+*.log
+data/processed_songs.json
