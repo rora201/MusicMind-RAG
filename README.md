@@ -26,3 +26,12 @@ Asistente musical basado en RAG (Retrieval-Augmented Generation) que recomienda 
 
 ## Demo en Vivo
 [Acceso a la interfaz de Gradio](https://5f9d3a13d6a31c7d2c.gradio.live/)
+
+## Demo imágenes
+[Demo 1](https://drive.google.com/file/d/1DiK_aKpnPrTmgnxJjgdI78o93xAlBUnY/view?usp=sharing)
+[Demo 2](https://drive.google.com/file/d/1tAubyoYSL8EmIlHkFHvgA7-ILnO7c11X/view?usp=sharing)
+[Demo 3](https://drive.google.com/file/d/1sOlkMQCLIiqcaglxhGb_1E0jshEm-qfv/view?usp=sharing)
+[Demo 4](https://drive.google.com/file/d/1vjyyeswDYYF7Cg-rLIpamZrmpUDrXwoB/view?usp=sharing)
+
+
+
